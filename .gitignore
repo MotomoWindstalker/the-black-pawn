@@ -1,0 +1,39 @@
+# Dependencies and tool caches
+node_modules/
+.npm/
+.cache/
+.parcel-cache/
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# Secrets and environment files (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+id_rsa
+id_rsa.pub
+
+# Editor and OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs and coverage
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Accidental build output (this site has no build step)
+dist/
+build/
+out/

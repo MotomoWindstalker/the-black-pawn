@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <title>Meet the Crew · The Black Pawn</title>
+  <meta name="description" content="Pick a member of The Black Pawn's crew and talk with them, in character, by lantern light.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="chat-page">
+  <div class="chat-sky" aria-hidden="true">
+    <div class="stars stars-a"></div>
+    <div class="stars stars-b"></div>
+    <div class="stars stars-c"></div>
+  </div>
+
+  <a class="skip" href="#main">Skip to the chat</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="emblem" src="emblem.svg" alt="">
+      <span class="brand__name">The Black Pawn</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html#about">The Ship</a>
+      <a href="index.html#crew">The Crew</a>
+      <a href="chat.html" aria-current="page">Meet the Crew</a>
+      <a href="index.html#watch">Watch</a>
+    </nav>
+  </header>
+
+  <main id="main" class="chat-main">
+    <div class="section-inner chat-intro">
+      <h1 class="section-title">Meet the Crew</h1>
+      <svg class="flourish" viewBox="0 0 240 16" aria-hidden="true" focusable="false">
+        <path fill="none" stroke="currentColor" stroke-width="1.2" d="M4 8 H96"/>
+        <path fill="none" stroke="currentColor" stroke-width="1.2" d="M144 8 H236"/>
+        <path fill="currentColor" d="M120 2.5 L126 8 L120 13.5 L114 8 Z"/>
+        <circle cx="104" cy="8" r="1.6" fill="currentColor"/>
+        <circle cx="136" cy="8" r="1.6" fill="currentColor"/>
+      </svg>
+      <p class="lede">Choose a crew member and have a word with them by lantern light.</p>
+    </div>
+
+    <div class="chat-app">
+      <div class="picker" id="picker" role="radiogroup" aria-label="Choose a crew member"></div>
+
+      <section class="panel" id="panel" aria-label="Conversation">
+        <span class="lantern" aria-hidden="true"></span>
+        <header class="panel__head" id="panel-head" hidden>
+          <div class="portrait portrait--md" id="panel-portrait" data-initials=""></div>
+          <div class="panel__who">
+            <h2 class="panel__name" id="panel-name"></h2>
+            <p class="panel__role" id="panel-role"></p>
+          </div>
+        </header>
+
+        <div class="panel__empty" id="panel-empty">
+          <p>Pick someone from the crew above, and the lantern will warm up.</p>
+        </div>
+
+        <div class="log" id="log" role="log" aria-live="polite" aria-relevant="additions" hidden></div>
+
+        <div class="typing" id="typing" hidden>
+          <span class="typing__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="typing__label" id="typing-label">is typing</span>
+        </div>
+
+        <form class="composer" id="composer" autocomplete="off" hidden>
+          <label class="sr-only" for="input">Your message</label>
+          <textarea id="input" rows="1" maxlength="300" placeholder="Say something..." enterkeyhint="send"></textarea>
+          <button class="btn composer__send" id="send" type="submit">Send</button>
+        </form>
+
+        <p class="panel__note" id="note"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__flag" aria-hidden="true"><img class="emblem" src="emblem.svg" alt=""></div>
+    <p>Stories by Motomo Windstalker · Animated with Grok Imagine</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="personas.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>

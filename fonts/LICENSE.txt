@@ -1,0 +1,7 @@
+Cinzel (designed by Natanael Gama) and Cormorant Garamond (designed by Christian Thalmann)
+are licensed under the SIL Open Font License, Version 1.1.
+
+https://scripts.sil.org/OFL
+
+These font files are bundled with this site so the page can be served with no external
+font service. The license of each font is unchanged by that bundling.

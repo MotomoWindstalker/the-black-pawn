@@ -1,0 +1,22 @@
+# Settings for the Black Pawn chat relay. See README.md for the full walkthrough.
+
+name = "black-pawn-chat"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Your website's address, exactly as it appears in the browser, with NO path and NO slash at the end.
+# For a GitHub Pages site this looks like: https://YOURNAME.github.io
+# You can list more than one, separated by commas.
+ALLOWED_ORIGIN = "https://motomowindstalker.github.io"
+
+# Which Grok model answers. Change this line any time; no other change is needed.
+MODEL = "grok-4.20-0309-non-reasoning"
+
+# Optional limits (the values shown are the defaults).
+MAX_OUTPUT_TOKENS = "220"
+MAX_HISTORY_MESSAGES = "10"
+RATE_PER_MINUTE = "10"
+RATE_PER_HOUR = "60"
+
+# The secret key is NOT stored here. You add it with:  npx wrangler secret put XAI_API_KEY
