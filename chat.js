@@ -27,11 +27,13 @@
     var el = document.createElement("div");
     el.className = "portrait portrait--" + size;
     el.setAttribute("data-initials", p.initials);
-    var img = document.createElement("img");
-    img.alt = "";
-    img.src = "images/" + p.slug + ".jpg";
-    img.addEventListener("error", function () { img.hidden = true; });
-    el.appendChild(img);
+    if (p.img) {
+      var img = document.createElement("img");
+      img.alt = "";
+      img.src = "images/" + p.slug + ".jpg";
+      img.addEventListener("error", function () { img.hidden = true; });
+      el.appendChild(img);
+    }
     return el;
   }
 
@@ -53,10 +55,47 @@
     picker.appendChild(b);
   });
 
+  // ---- tabs: show everyone, or one part of the crew at a time ----
+  var tabsEl = $("picker-tabs");
+  var groups = data.GROUPS || [];
+  var activeGroup = "all";
+  function showGroup(id) {
+    activeGroup = id;
+    Array.prototype.forEach.call(picker.querySelectorAll(".pick"), function (b) {
+      var p = bySlug[b.getAttribute("data-slug")];
+      b.hidden = !(id === "all" || (p && p.group === id));
+    });
+    if (tabsEl) {
+      Array.prototype.forEach.call(tabsEl.querySelectorAll(".tab"), function (t) {
+        t.setAttribute("aria-pressed", t.getAttribute("data-group") === id ? "true" : "false");
+      });
+    }
+    // keep exactly one visible pick in the tab order
+    var visible = picker.querySelectorAll(".pick:not([hidden])");
+    var current_ = picker.querySelector(".pick.is-active:not([hidden])");
+    Array.prototype.forEach.call(visible, function (b) { b.tabIndex = -1; });
+    if (current_) current_.tabIndex = 0; else if (visible[0]) visible[0].tabIndex = 0;
+    picker.scrollLeft = 0;
+  }
+  if (tabsEl && groups.length) {
+    [{ id: "all", label: "Everyone" }].concat(groups).forEach(function (g) {
+      var t = document.createElement("button");
+      t.type = "button";
+      t.className = "tab";
+      t.setAttribute("data-group", g.id);
+      t.setAttribute("aria-pressed", g.id === "all" ? "true" : "false");
+      t.textContent = g.label;
+      t.addEventListener("click", function () { showGroup(g.id); });
+      tabsEl.appendChild(t);
+    });
+  } else if (tabsEl) {
+    tabsEl.hidden = true;
+  }
+
   picker.addEventListener("keydown", function (e) {
     var keys = ["ArrowRight", "ArrowLeft", "ArrowDown", "ArrowUp"];
     if (keys.indexOf(e.key) === -1) return;
-    var buttons = Array.prototype.slice.call(picker.querySelectorAll(".pick"));
+    var buttons = Array.prototype.slice.call(picker.querySelectorAll(".pick:not([hidden])"));
     var i = buttons.indexOf(document.activeElement);
     if (i === -1) return;
     var next = (e.key === "ArrowRight" || e.key === "ArrowDown") ? i + 1 : i - 1;
@@ -99,6 +138,7 @@
     var p = bySlug[slug];
     if (!p) return;
     current = slug;
+    if (activeGroup !== "all" && p.group !== activeGroup) showGroup(p.group);
     showTyping(false);
     setBusy(false);
 
@@ -121,7 +161,7 @@
     empty.hidden = true;
     log.hidden = false;
     composer.hidden = false;
-    input.placeholder = "Say something to " + p.shortName + "...";
+    input.placeholder = p.shortName.length <= 9 ? "Say something to " + p.shortName + "..." : "Say something...";
 
     // conversation (greeting first, then anything said earlier in this visit)
     log.textContent = "";
@@ -232,9 +272,9 @@
     var active = picker.querySelector(".pick.is-active");
     if (active && active.scrollIntoView) active.scrollIntoView({ block: "nearest", inline: "center" });
     // Arrived from a crew card: bring the picker and panel into view.
-    setTimeout(function () { picker.scrollIntoView({ block: "start", behavior: "smooth" }); }, 50);
+    setTimeout(function () { (tabsEl || picker).scrollIntoView({ block: "start", behavior: "smooth" }); }, 50);
   } else {
-    var first = picker.querySelector(".pick");
+    var first = picker.querySelector(".pick:not([hidden])");
     if (first) first.tabIndex = 0;
   }
 })();

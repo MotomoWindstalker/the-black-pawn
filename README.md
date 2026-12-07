@@ -21,18 +21,19 @@ For GitHub Pages, publish the repository from the root of this folder (the folde
 - `emblem.svg` — the flag emblem (white wolf head over crossed sabers)
 - `favicon.svg` — the same emblem, used as the tab icon
 - `fonts/` — bundled Cinzel and Cormorant Garamond (SIL Open Font License). The live page does not call any font or script CDN. The only outside call is the chat relay, and only after `CHAT_ENDPOINT` is set.
-- `images/` — empty on purpose. Drop portraits here later.
+- `images/` — a round-cropped portrait for each crew member who has a picture, named after the crew member (for example `sister-echo.jpg`). Anyone without a picture shows a gold-ringed monogram instead.
 - `chat.html`, `chat.js`, `config.js`, `personas.js` — the Meet the Crew chat (see below)
+- `forms.html`, `forms.js` — The Captain's Many Forms, a gallery of Motomo's looks
 - `worker/` — the optional chat relay (Cloudflare Worker)
 
-A little vanilla JavaScript hides a missing portrait so the monogram fallback can show. The page reads fine with scripting turned off; a missing image may briefly show a broken-image mark until the script runs.
+Crew members without a picture simply show their monogram. The page reads fine with scripting turned off.
 
 ## Meet the Crew chat
 
 `chat.html` lets visitors pick a crew member and talk with them in character. Crew cards link to it ("Talk to ...").
 
 - `config.js` — the only setting: `CHAT_ENDPOINT`. **Leave it empty for PRACTICE MODE** (a few canned in-character lines per crew member, nothing is sent anywhere; a small "Practice mode" note shows under the chat). Set it to the relay's web address to go live.
-- `personas.js` — the shared rules and a short character brief per crew member, built only from the roster above. The same file also feeds the practice-mode lines.
+- `personas.js` — the shared rules and a short character brief per crew member, built from the crew manifest. The same file also feeds the practice-mode lines.
 - `chat.js` — the chat page (picker, typing indicator, Enter to send, short in-memory history sent with each request).
 - `worker/` — a small Cloudflare Worker relay that holds the Grok (xAI) API key, looks up the persona on the server, trims history, caps reply length, rate-limits and calls xAI. **No API key ever goes in the website files.** See `worker/README.md` for plain step-by-step setup, including setting a spending limit.
 
@@ -40,34 +41,15 @@ Tests (no real key needed): `node --test worker/worker.test.mjs`.
 
 If you edit `personas.js`, run `node worker/sync-personas.mjs` so the relay gets the same copy.
 
-## Adding crew portraits
+## The Captain's Many Forms
 
-Place a photograph at `images/<slug>.jpg`. The card is already wired for that path. If the file is missing, a gold-ringed circle shows the character's monogram instead.
+`forms.html` is a gallery of Captain Motomo Windstalker's looks. His appearance is always shifting, and this page is meant to grow with him.
 
-Slugs:
+To add a form, open `forms.js` and add an entry to the `FORMS` list (`slug`, `name`, and `blurb`). Then place a tall portrait at `images/forms/<slug>.jpg`. If the picture is not there yet, the tile shows a quiet placeholder with the ship's emblem until a portrait arrives. Keep the wording free of digits and number words, and keep every form anthropomorphic (Brother Dash, the only feral soul on the ship, is not a Motomo form).
 
-- `motomo-windstalker.jpg`
-- `silver.jpg`
-- `sablecross.jpg`
-- `nightfang.jpg`
-- `thunder.jpg`
-- `mossfang.jpg`
-- `reggie-frostworth.jpg`
-- `lumin.jpg`
-- `sage.jpg`
-- `moonfang.jpg`
-- `remy-starfox.jpg`
-- `brock.jpg`
-- `slider.jpg`
-- `wah.jpg`
-- `cooper.jpg`
-- `ash.jpg`
-- `monty.jpg`
-- `brother-silver.jpg`
-- `brother-riff.jpg`
-- `sister-solana.jpg`
+## Adding or changing a crew portrait
 
-Square or slightly tall images crop most kindly in the circle.
+Each portrait is a square JPG named after the crew member's short web name (the last part of their chat link, for example `chat.html?c=sister-echo` uses `images/sister-echo.jpg`). Replace the file to change a picture. To give someone a picture for the first time, add the JPG to `images/`, add an `<img>` line to their card in `index.html` (copy any card that already has one), and set `img: true` for them in `personas.js`. Square images, with the face in the upper middle, crop most kindly in the circle.
 
 ## Crew section — draft for Motomo to correct
 

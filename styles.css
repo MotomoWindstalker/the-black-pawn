@@ -1402,3 +1402,328 @@ blockquote p::after {
     animation: none;
   }
 }
+
+/* Phase four: the full crew
+   ------------------------------------------------------------------ */
+.crew-jump {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 0.55rem;
+  margin: 0 auto 2.6rem;
+  max-width: 46rem;
+}
+
+.crew-jump a {
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(232, 201, 120, 0.05);
+  font-family: var(--display);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--gold);
+  transition: background 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.crew-jump a:hover,
+.crew-jump a:focus-visible {
+  background: rgba(232, 201, 120, 0.16);
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.crew-group {
+  scroll-margin-top: 5.5rem;
+}
+
+.crew-group + .crew-group {
+  margin-top: 4rem;
+}
+
+.group-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.86rem;
+}
+
+.group-title::before,
+.group-title::after {
+  content: "";
+  flex: 0 1 4.5rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(232, 201, 120, 0.55));
+}
+
+.group-title::after {
+  transform: scaleX(-1);
+}
+
+.group-intro {
+  margin: 0 auto 1.6rem;
+  max-width: 34rem;
+  text-align: center;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.card {
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.card:hover,
+.card:focus-within {
+  transform: translateY(-3px);
+  border-color: rgba(232, 201, 120, 0.55);
+  box-shadow:
+    inset 0 0 0 1px rgba(232, 201, 120, 0.14),
+    0 14px 34px rgba(0, 0, 0, 0.55),
+    0 0 26px rgba(232, 201, 120, 0.09);
+}
+
+/* Real portraits are larger than the old monogram circles */
+.card .portrait {
+  width: 7.4rem;
+  height: 7.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.card .portrait::before {
+  font-size: 1.4rem;
+}
+
+.portrait img {
+  object-position: center 25%;
+}
+
+.card__talk--quiet {
+  color: var(--muted);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  font-style: italic;
+  text-transform: none;
+}
+
+.card__talk--quiet::after {
+  content: "";
+}
+
+@media (min-width: 1200px) {
+  .crew .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .crew-jump a {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:focus-within {
+    transform: none;
+  }
+}
+
+/* Chat: filter the picker by part of the crew */
+.picker-tabs {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding: 0.2rem 0.25rem 0.6rem;
+  margin: 0 -0.25rem;
+  scrollbar-width: none;
+}
+
+.picker-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  flex: 0 0 auto;
+  padding: 0.42rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--mist);
+  font-family: var(--display);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.tab:hover {
+  background: rgba(232, 201, 120, 0.08);
+}
+
+.tab[aria-pressed="true"] {
+  background: rgba(232, 201, 120, 0.16);
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.pick[hidden] {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .picker-tabs {
+    justify-content: center;
+  }
+}
+
+/* The Captain's Many Forms, and Motomo's card link
+   ------------------------------------------------------------------ */
+.card__more {
+  margin-top: 0.45rem;
+  font-family: var(--display);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--gold);
+}
+
+.card__more::after {
+  content: " \203A";
+}
+
+.card__more:hover {
+  color: var(--gold-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.forms-page .section-inner {
+  padding-bottom: 5rem;
+}
+
+.forms-intro {
+  max-width: 38rem;
+  margin: 0 auto 2.6rem;
+  text-align: center;
+}
+
+.forms-gallery {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.4rem;
+}
+
+.form-tile {
+  background:
+    linear-gradient(180deg, rgba(24, 33, 52, 0.94), rgba(10, 14, 24, 0.94));
+  border: 1px solid var(--line);
+  box-shadow:
+    inset 0 0 0 1px rgba(232, 201, 120, 0.08),
+    var(--shadow);
+  padding: 0.85rem 0.85rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.form-tile__frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: 0.35rem;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(42, 58, 88, 0.9), #0a0e16 70%);
+  border: 1px solid rgba(232, 201, 120, 0.28);
+  box-shadow: inset 0 0 0 1px rgba(7, 11, 20, 0.6);
+}
+
+.form-tile__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+
+.form-tile__frame img[hidden] {
+  display: none;
+}
+
+.form-tile__ph {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  padding: 1.2rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.form-tile__ph img {
+  width: 4.2rem;
+  height: 4.2rem;
+  opacity: 0.45;
+  filter: saturate(0.8);
+}
+
+.form-tile__ph span {
+  font-family: var(--display);
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0.8;
+}
+
+.form-tile.has-image .form-tile__ph {
+  display: none;
+}
+
+.form-tile__name {
+  margin: 0 0 0.4rem;
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--cream);
+  text-align: center;
+}
+
+.form-tile__blurb {
+  margin: 0;
+  text-align: center;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+@media (min-width: 640px) {
+  .forms-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .forms-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6rem;
+  }
+}

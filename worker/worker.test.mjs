@@ -54,7 +54,7 @@ test("happy path: persona looked up server-side, key sent only upstream, reply r
   assert.ok(b.max_output_tokens <= 400);
   assert.equal(b.input[0].role, "system");
   assert.equal(b.input[0].content, PERSONAS.BY_SLUG["motomo-windstalker"].prompt);
-  assert.match(b.input[0].content, /smoky Southern drawl/);
+  assert.match(b.input[0].content, /bluesy/);
 });
 
 test("visitor cannot rewrite the system prompt (system messages are dropped)", async () => {
@@ -203,7 +203,8 @@ test("extractReply understands both API shapes and returns empty for junk", () =
 });
 
 test("every persona has the shared rules and a distinct character section", () => {
-  assert.equal(PERSONAS.ORDER.length, 20);
+  assert.ok(PERSONAS.ORDER.length >= 50, "the whole crew is present");
+  assert.equal(PERSONAS.ORDER.length, PERSONAS.LIST.length);
   const seen = new Set();
   for (const slug of PERSONAS.ORDER) {
     const p = PERSONAS.BY_SLUG[slug];
@@ -217,4 +218,18 @@ test("every persona has the shared rules and a distinct character section", () =
   }
   const b = buildUpstream(PERSONAS.BY_SLUG["ash"], [{ role: "user", content: "x" }], { apiStyle: "responses", baseUrl: "u", model: "m", maxOutputTokens: 10 });
   assert.equal(b.url, "u/responses");
+});
+
+test("persona text is free of digits, number words and Christmas, and every group is known", () => {
+  const nums = /\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|once|twice|first|second|third|half|single|double|twin|dozen)\b/i;
+  const groupIds = new Set(PERSONAS.GROUPS.map((g) => g.id));
+  for (const p of PERSONAS.LIST) {
+    assert.ok(groupIds.has(p.group), p.slug + " has a known group");
+    const texts = [p.name, p.shortName, p.role, p.greeting, p.who, ...p.lines].map((t) => t.replace(/\b(First|Second|Third) Mate\b/g, "MATE"));
+    for (const t of texts) {
+      assert.ok(!/\d/.test(t), p.slug + " has a digit: " + t.slice(0, 60));
+      assert.ok(!nums.test(t), p.slug + " has a number word: " + t.slice(0, 60));
+      assert.ok(!/christmas/i.test(t), p.slug);
+    }
+  }
 });

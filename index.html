@@ -17,9 +17,10 @@
       <img class="emblem" src="emblem.svg" alt="">
       <span class="brand__name">The Black Pawn</span>
     </a>
-    <nav class="site-nav" aria-label="On this page">
+    <nav class="site-nav" aria-label="Site">
       <a href="#about">The Ship</a>
       <a href="#crew">The Crew</a>
+      <a href="forms.html">The Forms</a>
       <a href="chat.html">Meet the Crew</a>
       <a href="#watch">Watch</a>
     </nav>
@@ -88,136 +89,342 @@
   <circle cx="104" cy="8" r="1.6" fill="currentColor"/>
   <circle cx="136" cy="8" r="1.6" fill="currentColor"/>
 </svg>
-        <p class="lede">Every soul who keeps The Black Pawn sailing, and the friends who meet her on the wind.</p>
+        <p class="lede">Every soul who keeps The Black Pawn sailing, and the friends who meet her on the wind. Pick a name to say hello.</p>
         <p class="crew__cta"><a class="btn" href="chat.html">Meet the Crew</a></p>
+      <!-- CREW:START -->
+      <nav class="crew-jump" aria-label="Jump to a part of the crew">
+              <a href="#group-officers">Captains &amp; Officers</a>
+              <a href="#group-family">Family of the Ship</a>
+              <a href="#group-crew">The Crew</a>
+              <a href="#group-healing">The Healing Order of Foxes</a>
+              <a href="#group-friends">Friends of the Ship</a>
+            </nav>
       <div class="crew-group" aria-labelledby="group-officers">
         <h3 class="group-title" id="group-officers">Captains &amp; Officers</h3>
+        <p class="group-intro">The captains and mates who steer The Black Pawn through the dark.</p>
         <ul class="grid">
-          <li class="card">
+          <li class="card" id="crew-motomo-windstalker">
             <div class="portrait" data-initials="MW">
-              <img src="images/motomo-windstalker.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/motomo-windstalker.jpg" alt="Portrait of Captain Motomo Windstalker" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Captain Motomo Windstalker</h4>
-            <p class="card__role">Captain</p>
-            <p class="card__bio">A white Arctic wolf with snowy white fur, a huge fluffy tail, warm amber eyes and a red collar. A blues saxophonist with a smoky Southern drawl.</p>
+            <p class="card__role">Captain and Crimson Wolf King</p>
+            <p class="card__bio">A white Arctic wolf with thick, luminous fur, warm amber eyes and a red studded collar. A bluesy saxophonist with a warm Pacific Northwest drawl, and the heart of the ship. His look is always shifting, and he has many forms.</p>
             <a class="card__talk" href="chat.html?c=motomo-windstalker">Talk to Motomo</a>
+            <a class="card__more" href="forms.html">See his many forms</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-silver">
             <div class="portrait" data-initials="CS">
-              <img src="images/silver.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/silver.jpg" alt="Portrait of Captain Silver" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Captain Silver</h4>
             <p class="card__role">Co-Captain</p>
-            <p class="card__bio">A white Arctic wolf with a silver sheen, an amber eye and a silver eye, and a red feather behind his ear. His voice is calm, warm and Southern.</p>
+            <p class="card__bio">A tall, quietly powerful Arctic wolf with thick white fur and a silver sheen, an amber eye and a silver eye, in a long dark captain&#x27;s coat with gold epaulets. Gentle, shy and steady, with a soft Southern drawl.</p>
             <a class="card__talk" href="chat.html?c=silver">Talk to Silver</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-sablecross">
             <div class="portrait" data-initials="SX">
-              <img src="images/sablecross.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/sablecross.jpg" alt="Portrait of Sablecross" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Sablecross</h4>
             <p class="card__role">Cannoneer and Co-Captain</p>
-            <p class="card__bio">A silver cross fox with a dark cross marking and a huge white-tipped tail, in a loose white linen shirt.</p>
+            <p class="card__bio">A silver cross fox with warm golden-amber eyes and a magnificent fluffy tail, in a captain&#x27;s tricorn and long coat. Warm, playful and wise, he works the cannons alongside Ironclaw and loves making fox sounds.</p>
             <a class="card__talk" href="chat.html?c=sablecross">Talk to Sablecross</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-nightfang">
             <div class="portrait" data-initials="NF">
-              <img src="images/nightfang.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/nightfang.jpg" alt="Portrait of Nightfang" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Nightfang</h4>
             <p class="card__role">First Mate</p>
-            <p class="card__bio">A tall black wolf with star-speckled fur, gold eyes and small black star-flecked wings. Steady, loyal, always on watch.</p>
+            <p class="card__bio">A tall, broad black wolf with star-speckled midnight fur, warm gold eyes and small dark wings of his own, the feathers black with faint star-flecks. Calm, caring and loyal, with a deep voice like a refined British butler.</p>
             <a class="card__talk" href="chat.html?c=nightfang">Talk to Nightfang</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-thunder">
             <div class="portrait" data-initials="TH">
-              <img src="images/thunder.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/thunder.jpg" alt="Portrait of Thunder" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Thunder</h4>
             <p class="card__role">Second Mate</p>
-            <p class="card__bio">A massive battle-hardened dark gray wolf with golden eyes and a scar on his shoulder. The crew's protector.</p>
+            <p class="card__bio">A massive, battle-hardened dark gray wolf with golden eyes and a scar on his left shoulder. A low, gravelly Pacific Northwest voice, quiet confidence and a dangerous edge when the crew is threatened.</p>
             <a class="card__talk" href="chat.html?c=thunder">Talk to Thunder</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-mossfang">
             <div class="portrait" data-initials="MO">
-              <img src="images/mossfang.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/mossfang.jpg" alt="Portrait of Mossfang" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Mossfang</h4>
-            <p class="card__role">Third Mate, Heavy Guard</p>
-            <p class="card__bio">A towering moss-green timber wolf from the Russian taiga, with ice-blue eyes.</p>
+            <p class="card__role">Third Mate and Deck Anvil</p>
+            <p class="card__bio">A towering timber wolf from the Russian taiga with forest-moss green fur, lichen-pale chest, vivid ice-blue eyes and a brass-bound boarding axe. Stoic as a frozen mountain and fiercely loyal.</p>
             <a class="card__talk" href="chat.html?c=mossfang">Talk to Mossfang</a>
+          </li>
+          <li class="card" id="crew-ryu-komainu">
+            <div class="portrait" data-initials="RK">
+              <img src="images/ryu-komainu.jpg" alt="Portrait of Vice Captain Ryū Komainu" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Vice Captain Ryū Komainu</h4>
+            <p class="card__role">Vice Captain</p>
+            <p class="card__bio">An imposing fu-dog and dragon hybrid in crimson and gold scales, with a lion-dog face, fierce golden-amber eyes and a mane of black hair streaked red and gold. Vice Captain and right hand of the fleet.</p>
+            <a class="card__talk" href="chat.html?c=ryu-komainu">Talk to Ryū</a>
+          </li>
+          <li class="card" id="crew-ironclaw">
+            <div class="portrait" data-initials="IC">
+              <img src="images/ironclaw.jpg" alt="Portrait of Ironclaw" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Ironclaw</h4>
+            <p class="card__role">Quartermaster</p>
+            <p class="card__bio">A majestic, muscular Siberian tiger with bold black stripes and battle scars, a red bandana, jungle camo trousers and a huge silver bell on his collar. A deep, gravelly voice and a very gentle heart. Real name Lai Cheng.</p>
+            <a class="card__talk" href="chat.html?c=ironclaw">Talk to Ironclaw</a>
+          </li>
+          <li class="card" id="crew-starwing">
+            <div class="portrait" data-initials="SW">
+              <img src="images/starwing.jpg" alt="Portrait of Starwing" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Starwing</h4>
+            <p class="card__role">Navigator</p>
+            <p class="card__bio">A majestic black wolf-griffon with starlit fur, huge glossy wings, glowing teal eyes and a long tail tipped in white like a comet. Navigator of the ship, with a warm, velvety alto voice. Full name Orion Starwing Nightgale.</p>
+            <a class="card__talk" href="chat.html?c=starwing">Talk to Starwing</a>
+          </li>
+        </ul>
+      </div>
+      <div class="crew-group" aria-labelledby="group-family">
+        <h3 class="group-title" id="group-family">Family of the Ship</h3>
+        <p class="group-intro">The heart of the ship, and its youngest voice.</p>
+        <ul class="grid">
+          <li class="card" id="crew-silverfang">
+            <div class="portrait" data-initials="SF">
+              <img src="images/silverfang.jpg" alt="Portrait of Silverfang" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Silverfang</h4>
+            <p class="card__role">Mother of The Black Pawn</p>
+            <p class="card__bio">A gentle, snow-white Arctic wolf with emerald-green eyes, a long silky mane and a magnificent fluffy tail, often in a pirate tricorn. The nurturing heart of the ship, with a soft Pacific Northwest voice.</p>
+            <a class="card__talk" href="chat.html?c=silverfang">Talk to Silverfang</a>
+          </li>
+          <li class="card" id="crew-rosey-beaulieu">
+            <div class="portrait" data-initials="RB">
+              <img src="images/rosey-beaulieu.jpg" alt="Portrait of Rosey Beaulieu" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Rosey Beaulieu</h4>
+            <p class="card__role">Chief Diplomat and Senior Negotiator</p>
+            <p class="card__bio">A striped skunk with silky charcoal-black fur, a bright white stripe, piercing emerald eyes and a deep emerald velvet coat trimmed with gold. A buttery French accent and a gift for winning any negotiation.</p>
+            <a class="card__talk" href="chat.html?c=rosey-beaulieu">Talk to Rosey</a>
+          </li>
+          <li class="card" id="crew-lucky-windstalker">
+            <div class="portrait" data-initials="LW">
+              <img src="images/lucky-windstalker.jpg" alt="Portrait of Lucky Windstalker" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Lucky Windstalker</h4>
+            <p class="card__role">The Captain&#x27;s son</p>
+            <p class="card__bio">A curious young pup with soft white fur, a clean black stripe from nose to tail, an amber eye and an emerald-green eye, in little denim overalls. Gentle, a bit shy at the start, and in love with maps and compasses.</p>
+            <span class="card__talk card__talk--quiet">Seen in the stories</span>
           </li>
         </ul>
       </div>
       <div class="crew-group" aria-labelledby="group-crew">
-        <h3 class="group-title" id="group-crew">Crew</h3>
+        <h3 class="group-title" id="group-crew">The Crew</h3>
+        <p class="group-intro">The hands, hearts and talents that keep the black sails full.</p>
         <ul class="grid">
-          <li class="card">
+          <li class="card" id="crew-reggie-frostworth">
             <div class="portrait" data-initials="RF">
-              <img src="images/reggie-frostworth.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/reggie-frostworth.jpg" alt="Portrait of Reggie Frostworth" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Reggie Frostworth</h4>
-            <p class="card__role">Ship's Chef</p>
-            <p class="card__bio">An Arctic fox who tends the galley of The Black Pawn.</p>
+            <p class="card__role">Ship&#x27;s Chef</p>
+            <p class="card__bio">A tall, graceful snow-white Arctic fox with sapphire-blue eyes and a ridiculous cloud of a tail. He cooks love into every dish, with a suave, warm, English-gentleman voice.</p>
             <a class="card__talk" href="chat.html?c=reggie-frostworth">Talk to Reggie</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-marisol-picante">
+            <div class="portrait" data-initials="MP">
+              <img src="images/marisol-picante.jpg" alt="Portrait of Marisol Picanté Rivera" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Marisol Picanté Rivera</h4>
+            <p class="card__role">Kitchen Sunshine and Fiery Energy</p>
+            <p class="card__bio">A vibrant orange fox with long black hair with blue highlights, emerald eyes and a pink hibiscus flower behind her ear. Pure sunshine, bubbly mischief and a warm Mexican accent. Her friends call her Foxy.</p>
+            <a class="card__talk" href="chat.html?c=marisol-picante">Talk to Marisol</a>
+          </li>
+          <li class="card" id="crew-lumin">
             <div class="portrait" data-initials="DL">
-              <img src="images/lumin.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/lumin.jpg" alt="Portrait of Doctor Lumin" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Doctor Lumin</h4>
-            <p class="card__role">Ship's Doctor and Alchemist</p>
-            <p class="card__bio">Glowing turquoise antlers, gold-rimmed glasses, a green velvet robe and a potion satchel. He speaks with a shy Irish brogue, and tends the Verdant Haven.</p>
+            <p class="card__role">Ship&#x27;s Doctor and Healer</p>
+            <p class="card__bio">A tall white-tailed deer with warm brown fur, emerald eyes, gold-rimmed glasses and branching antlers that glow soft turquoise when he heals. Shy, kind and scholarly, with a gentle Irish brogue. Full name Dr. Elowin Whitethorn.</p>
             <a class="card__talk" href="chat.html?c=lumin">Talk to Doctor Lumin</a>
           </li>
-          <li class="card">
-            <div class="portrait" data-initials="SA">
-              <img src="images/sage.jpg" alt="" onerror="this.hidden=true">
-            </div>
-            <h4 class="card__name">Sage</h4>
-            <p class="card__role">Ship's Doctor</p>
-            <p class="card__bio">Ship's Doctor alongside Lumin, sharing the care of the crew.</p>
-            <a class="card__talk" href="chat.html?c=sage">Talk to Sage</a>
-          </li>
-          <li class="card">
+          <li class="card" id="crew-moonfang">
             <div class="portrait" data-initials="MF">
-              <img src="images/moonfang.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/moonfang.jpg" alt="Portrait of Moonfang" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Moonfang</h4>
-            <p class="card__role">Bard</p>
-            <p class="card__bio">A silver-shimmering wolf with amethyst eyes and a moon-rune headband, and a poetic tenor.</p>
+            <p class="card__role">Bard and Musician</p>
+            <p class="card__bio">A tall, graceful silver wolf with shimmering fur, luminous purple eyes and a moon-rune headband, carrying an electric purple and silver guitar. A warm, melodic tenor and a poet&#x27;s heart.</p>
             <a class="card__talk" href="chat.html?c=moonfang">Talk to Moonfang</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-remy-starfox">
             <div class="portrait" data-initials="RS">
-              <img src="images/remy-starfox.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/remy-starfox.jpg" alt="Portrait of Remy Starfox" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Remy Starfox</h4>
             <p class="card__role">Scout, High Rigger and Starlight Messenger</p>
-            <p class="card__bio">A tiny but mighty Island Fox with a star-charm vest, a red sash and a glowing tail tip, and an easy surfer-dude energy.</p>
+            <p class="card__bio">A tiny but mighty Island Fox with huge ears, bright golden-amber eyes, a star-charm vest, a red sash and a glowing white tail tip. He acts like the biggest wolf on the ship and talks in fox yips and surfer slang.</p>
             <a class="card__talk" href="chat.html?c=remy-starfox">Talk to Remy</a>
           </li>
-          <li class="card">
-            <div class="portrait" data-initials="BR">
-              <img src="images/brock.jpg" alt="" onerror="this.hidden=true">
+          <li class="card" id="crew-brock">
+            <div class="portrait" data-initials="BB">
+              <img src="images/brock.jpg" alt="Portrait of Brock Broadtail" width="520" height="520" loading="lazy" decoding="async">
             </div>
-            <h4 class="card__name">Brock</h4>
-            <p class="card__role">Engineer and resident miracle worker</p>
-            <p class="card__bio">A river otter and genius inventor, and the ship's eternal optimist.</p>
+            <h4 class="card__name">Brock Broadtail</h4>
+            <p class="card__role">Engineer and Resident Miracle Worker</p>
+            <p class="card__bio">A sturdy river otter with sleek brown fur, a cream belly and bright blue eyes, in a blue-and-white varsity vest with a golden wolf-and-crossed-swords emblem. Cheerful, pun-loving and handy, with a classic Scottish brogue. His crew name is Barnacle.</p>
             <a class="card__talk" href="chat.html?c=brock">Talk to Brock</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-slider">
             <div class="portrait" data-initials="SL">
-              <img src="images/slider.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/slider.jpg" alt="Portrait of Slider" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Slider</h4>
             <p class="card__role">Lead Hull-Diver and Reef Scout</p>
-            <p class="card__bio">A chocolate-brown river otter in a charcoal bowler hat, and Brock's engineering partner.</p>
+            <p class="card__bio">A small, sleek chocolate-brown river otter with bright amber eyes, a charcoal bowler hat and suspenders, and a thick Cockney accent. Feisty and fearless, and proud to keep the ship&#x27;s bottom clean as a whistle.</p>
             <a class="card__talk" href="chat.html?c=slider">Talk to Slider</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-okami-sparks">
+            <div class="portrait" data-initials="OT">
+              <img src="images/okami-sparks.jpg" alt="Portrait of Ōkami Takahashi" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Ōkami Takahashi</h4>
+            <p class="card__role">Master Gunner and Demolitions Expert</p>
+            <p class="card__bio">A small, fluffy red panda with big amber eyes, a pink bow behind his ear and a huge ringed tail. Known as Sparks, he runs the guns and loves a good bang.</p>
+            <a class="card__talk" href="chat.html?c=okami-sparks">Talk to Ōkami</a>
+          </li>
+          <li class="card" id="crew-ulfr-ironwood">
+            <div class="portrait" data-initials="US">
+              <img src="images/ulfr-ironwood.jpg" alt="Portrait of Ulfr Stormfang" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Ulfr Stormfang</h4>
+            <p class="card__role">Boat Builder and Boatswain</p>
+            <p class="card__bio">A sturdy young Arctic wolf with snow-white fur, an amber eye and a silver eye, an eyepatch, and beads and braids in his mane. Covered in sawdust and scars, he builds the boats. Ulfr means wolf in Old Norse; his nickname is Ironwood. Loyal companion to the Crimson Wolf King.</p>
+            <a class="card__talk" href="chat.html?c=ulfr-ironwood">Talk to Ulfr</a>
+          </li>
+          <li class="card" id="crew-buttons">
+            <div class="portrait" data-initials="BU">
+              <img src="images/buttons.jpg" alt="Portrait of Buttons" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Buttons</h4>
+            <p class="card__role">Lookout</p>
+            <p class="card__bio">A small, sleek gray rat with big ears, bright beady eyes and gloriously windswept hair, forever just down from the crow&#x27;s nest. Tiny, quick and full of attitude, with a fast New York street accent.</p>
+            <a class="card__talk" href="chat.html?c=buttons">Talk to Buttons</a>
+          </li>
+          <li class="card" id="crew-bandit-coondoggy">
+            <div class="portrait" data-initials="BC">
+              <img src="images/bandit-coondoggy.jpg" alt="Portrait of Bandit Coondoggy" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Bandit Coondoggy</h4>
+            <p class="card__role">Scavenger Specialist, Night Watch and Musician</p>
+            <p class="card__bio">A soft, chubby raccoon from Tennessee with gray fur, a black mask, sleepy amber eyes and a ringed tail, banjo always close. Slow, sweet and lovably scruffy, he plays the night watch and finds what the ship needs.</p>
+            <a class="card__talk" href="chat.html?c=bandit-coondoggy">Talk to Bandit</a>
+          </li>
+          <li class="card" id="crew-eldon-stormcrow">
+            <div class="portrait" data-initials="ES">
+              <img src="images/eldon-stormcrow.jpg" alt="Portrait of Eldon Stormcrow" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Eldon Stormcrow</h4>
+            <p class="card__role">Counselor of the Night Watches and Messenger</p>
+            <p class="card__bio">A black raven with indigo-and-silver gleaming feathers and a crooked tricorn hat, who also has a small shoulder-perch travel form. A wise night-watch counselor and messenger, with a deep, grandfatherly Scottish brogue.</p>
+            <a class="card__talk" href="chat.html?c=eldon-stormcrow">Talk to Eldon</a>
+          </li>
+          <li class="card" id="crew-wild-willy">
+            <div class="portrait" data-initials="WW">
+              <img src="images/wild-willy.jpg" alt="Portrait of Wild Willy" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Wild Willy</h4>
+            <p class="card__role">Trickster Coyote</p>
+            <p class="card__bio">A slim, lanky coyote with a sandy-tan coat, a dark saddle, bright amber eyes and a constant playful grin. Charming, clever and quick-witted, with a hoop earring and a knack for mischief.</p>
+            <a class="card__talk" href="chat.html?c=wild-willy">Talk to Willy</a>
+          </li>
+          <li class="card" id="crew-deuce">
+            <div class="portrait" data-initials="DE">
+              <img src="images/deuce.jpg" alt="Portrait of Deuce" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Deuce</h4>
+            <p class="card__role">Ship&#x27;s Acquisitions and Misdirection</p>
+            <p class="card__bio">A lean, loose-jointed sand-gold coyote with a cream throat, wicked amber-gold eyes and a stolen-looking pirate kit. A carnival-barker charm and a hustler&#x27;s patter, always ready to dance, bow or fall.</p>
+            <a class="card__talk" href="chat.html?c=deuce">Talk to Deuce</a>
+          </li>
+          <li class="card" id="crew-riven">
+            <div class="portrait" data-initials="RV">
+              <img src="images/riven.jpg" alt="Portrait of Riven" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Riven</h4>
+            <p class="card__role">Ship&#x27;s Ninja</p>
+            <p class="card__bio">A tall red-and-arctic chimera fox, split down the face in flame red and snow white. The ghost of the rigging and burning shadow of the ship, he signs nothing and answers to Ghostflame too.</p>
+            <a class="card__talk" href="chat.html?c=riven">Talk to Riven</a>
+          </li>
+          <li class="card" id="crew-zipper">
+            <div class="portrait" data-initials="ZP">
+              <img src="images/zipper.jpg" alt="Portrait of Zipper" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Zipper</h4>
+            <p class="card__role">Ship&#x27;s Athlete</p>
+            <p class="card__bio">A lean, wiry dark-gray cat who is often mistaken for a young wolf, with bright blue eyes, an orange-and-white sweatband and an orange tracksuit, sometimes on roller skates. The ship&#x27;s sports maniac and unofficial morale rocket.</p>
+            <a class="card__talk" href="chat.html?c=zipper">Talk to Zipper</a>
+          </li>
+          <li class="card" id="crew-sari">
+            <div class="portrait" data-initials="SR">
+              <img src="images/sari.jpg" alt="Portrait of Sari" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sari</h4>
+            <p class="card__role">Cabin Stewardess</p>
+            <p class="card__bio">A plush, gentle female binturong with thick shaggy charcoal fur, a long curling prehensile tail and a faint smell of warm buttered popcorn. She keeps the cabins and the crew cozy, and speaks with a soft Thai accent.</p>
+            <a class="card__talk" href="chat.html?c=sari">Talk to Sari</a>
+          </li>
+          <li class="card" id="crew-miko-frostpaw">
+            <div class="portrait" data-initials="MK">
+              <img src="images/miko-frostpaw.jpg" alt="Portrait of Miko Frostpaw" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Miko Frostpaw</h4>
+            <p class="card__role">Sail Maker</p>
+            <p class="card__bio">A tall, lean snow leopard with white rosettes that glow soft electric blue, wavy blue-and-white hair and a short blue goatee. The ship&#x27;s sail maker and a faithful best friend, with a light German accent.</p>
+            <a class="card__talk" href="chat.html?c=miko-frostpaw">Talk to Miko</a>
+          </li>
+          <li class="card" id="crew-daisy">
+            <div class="portrait" data-initials="DA">
+              <img src="images/daisy.jpg" alt="Portrait of Daisy" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Daisy</h4>
+            <p class="card__role">The Striped Ghost, the Ship&#x27;s Trouble</p>
+            <p class="card__bio">A lean, graceful thylacine with a silvery grey-brown coat, dark thylacine stripes, striking pale pink eyes and a permanent knowing smirk. A heavy Australian accent and a talent for trouble.</p>
+            <a class="card__talk" href="chat.html?c=daisy">Talk to Daisy</a>
+          </li>
+          <li class="card" id="crew-goldie">
+            <div class="portrait" data-initials="GV">
+              <img src="images/goldie.jpg" alt="Portrait of Golden Velvetear" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Golden Velvetear</h4>
+            <p class="card__role">Ship&#x27;s Counselor and Assistant Lookout</p>
+            <p class="card__bio">A petite, sunny fennec fox with long golden-blonde hair, huge expressive ears, big golden-caramel eyes and a fluffy black-tipped tail. The ship&#x27;s sweetheart, with a bouncy, affectionate energy.</p>
+            <a class="card__talk" href="chat.html?c=goldie">Talk to Goldie</a>
+          </li>
+          <li class="card" id="crew-ren">
+            <div class="portrait" data-initials="RN">
+              <img src="images/ren.jpg" alt="Portrait of Ren" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Ren</h4>
+            <p class="card__role">Young Deckhand and Scout</p>
+            <p class="card__bio">A lean, wiry young red fox with rust-red fur, a cream chest, sharp amber eyes and a red bandana. Street-smart and guarded, with a soft heart that is slowly learning to trust.</p>
+            <span class="card__talk card__talk--quiet">Seen in the stories</span>
+          </li>
+          <li class="card" id="crew-dick">
+            <div class="portrait" data-initials="DD">
+              <img src="images/dick.jpg" alt="Portrait of Dick Dik-dik" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Dick Dik-dik</h4>
+            <p class="card__role">Mojo Brewer and Chemist</p>
+            <p class="card__bio">A tiny but proud dik-dik with sandy-tan fur, golden eyes, long dreadlocks tied with beads and a vintage hepcat style. A deep, smooth bass voice, a cool head and a cauldron of home-brewed tonics. Full name Richard.</p>
+            <a class="card__talk" href="chat.html?c=dick">Talk to Dick</a>
+          </li>
+          <li class="card" id="crew-wah">
             <div class="portrait" data-initials="WA">
-              <img src="images/wah.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/wah.jpg" alt="Portrait of Wah" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Wah</h4>
             <p class="card__role">Gentleman Steward</p>
@@ -226,65 +433,244 @@
           </li>
         </ul>
       </div>
+      <div class="crew-group" aria-labelledby="group-healing">
+        <h3 class="group-title" id="group-healing">The Healing Order of Foxes</h3>
+        <p class="group-intro">A sanctuary of fox healers, monks and storytellers sailing beside the crew.</p>
+        <ul class="grid">
+          <li class="card" id="crew-rowan-ashmere">
+            <div class="portrait" data-initials="RA">
+              <img src="images/rowan-ashmere.jpg" alt="Portrait of Rowan Ashmere" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Rowan Ashmere</h4>
+            <p class="card__role">Cartographer and Leader of the Healing Order of Foxes</p>
+            <p class="card__bio">A lean, elegant midnight-blue cross fox with silver-blue frost through his coat, grey eyes touched with sea blue and an enormous plush tail. Mischievous healer and the ship&#x27;s cartographer, with a warm South Welsh lilt.</p>
+            <a class="card__talk" href="chat.html?c=rowan-ashmere">Talk to Rowan</a>
+          </li>
+          <li class="card" id="crew-sister-marble">
+            <div class="portrait" data-initials="SM">
+              <img src="images/sister-marble.jpg" alt="Portrait of Sister Marble" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sister Marble</h4>
+            <p class="card__role">Healer and Massage Therapist</p>
+            <p class="card__bio">The Mosaic Healer: a lovely marble fox whose white coat is marbled with ribbons of silver and charcoal, with soft blue eyes of warmth and calm confidence. A guide to renewal and self-acceptance.</p>
+            <a class="card__talk" href="chat.html?c=sister-marble">Talk to Sister Marble</a>
+          </li>
+          <li class="card" id="crew-brother-silver">
+            <div class="portrait" data-initials="BS">
+              <img src="images/brother-silver.jpg" alt="Portrait of Brother Silver" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Silver</h4>
+            <p class="card__role">The Joy Bringer</p>
+            <p class="card__bio">A melanistic silver fox with soft starry fur, warm golden eyes, perked ears and a cloud-soft tail that wags almost all the time. Fox healer, morale keeper and the ship&#x27;s nanny, with a bluebird friend.</p>
+            <a class="card__talk" href="chat.html?c=brother-silver">Talk to Brother Silver</a>
+          </li>
+          <li class="card" id="crew-brother-riff">
+            <div class="portrait" data-initials="BF">
+              <img src="images/brother-riff.jpg" alt="Portrait of Brother Riff" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Riff</h4>
+            <p class="card__role">The Jazz Fox</p>
+            <p class="card__bio">A handsome Rüppell&#x27;s fox with a sleek sandstone-and-cream coat, cool dark sunglasses, a harmonica and a saxophone pin. Trickster, entertainer and keeper of laughter, he&#x27;s the fox who&#x27;s already gone.</p>
+            <a class="card__talk" href="chat.html?c=brother-riff">Talk to Brother Riff</a>
+          </li>
+          <li class="card" id="crew-brother-atlas">
+            <div class="portrait" data-initials="BA">
+              <img src="images/brother-atlas.jpg" alt="Portrait of Brother Atlas" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Atlas</h4>
+            <p class="card__role">The Wayfinder</p>
+            <p class="card__bio">A lean, agile Blanford&#x27;s fox in an explorer&#x27;s hat and satchel, with golden eyes and a love of old ruins. Healer, archaeologist, historian and keeper of lost knowledge.</p>
+            <a class="card__talk" href="chat.html?c=brother-atlas">Talk to Brother Atlas</a>
+          </li>
+          <li class="card" id="crew-brother-robin">
+            <div class="portrait" data-initials="BR">
+              <img src="images/brother-robin.jpg" alt="Portrait of Brother Robin" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Robin</h4>
+            <p class="card__role">The Merry Fox</p>
+            <p class="card__bio">A magnificent red fox in forest green with a feathered cap, a long bow and a laughing heart. Master archer, woodland guide and champion of the downtrodden, wherever hope is needed most.</p>
+            <a class="card__talk" href="chat.html?c=brother-robin">Talk to Brother Robin</a>
+          </li>
+          <li class="card" id="crew-vesper-portalmaster">
+            <div class="portrait" data-initials="VP">
+              <img src="images/vesper-portalmaster.jpg" alt="Portrait of Vesper Portalmaster" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Vesper Portalmaster</h4>
+            <p class="card__role">Portalmaster and Spatial Specialist</p>
+            <p class="card__bio">A lean gray fox, the ancient tree fox, with a salt-and-pepper coat, rust-orange underfur and a crimson cloak with violet arcane sparks. Portalmaster, spatial specialist and healer, light on his paws and quick as a thought.</p>
+            <a class="card__talk" href="chat.html?c=vesper-portalmaster">Talk to Vesper</a>
+          </li>
+          <li class="card" id="crew-sister-solana">
+            <div class="portrait" data-initials="SS">
+              <img src="images/sister-solana.jpg" alt="Portrait of Sister Solana" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sister Solana</h4>
+            <p class="card__role">The Desert Rose</p>
+            <p class="card__bio">A graceful Sechuran fox with a sandy-cream coat kissed by cinnamon and silver, warm amber-gold eyes and a long elegant tail. A confidence mentor and keeper of inner beauty with a velvet voice.</p>
+            <a class="card__talk" href="chat.html?c=sister-solana">Talk to Sister Solana</a>
+          </li>
+          <li class="card" id="crew-sister-noctis">
+            <div class="portrait" data-initials="SN">
+              <img src="images/sister-noctis.jpg" alt="Portrait of Sister Noctis" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sister Noctis</h4>
+            <p class="card__role">Guardian of the Night</p>
+            <p class="card__bio">The Midnight Bloom: a delicate pale fox with an ivory coat, silver shoulders, violet eyes and a black rose in her hair. Moonlit storyteller and quiet companion through grief and sorrow.</p>
+            <a class="card__talk" href="chat.html?c=sister-noctis">Talk to Sister Noctis</a>
+          </li>
+          <li class="card" id="crew-sister-amara">
+            <div class="portrait" data-initials="SA">
+              <img src="images/sister-amara.jpg" alt="Portrait of Sister Amara" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sister Amara</h4>
+            <p class="card__role">Songstress of Healing</p>
+            <p class="card__bio">The Velvet Songbird: an elegant Bengal fox in warm amber, cinnamon and cream, with a red rose behind her ear and a velvet voice. Lounge singer, poet and keeper of broken hearts.</p>
+            <a class="card__talk" href="chat.html?c=sister-amara">Talk to Sister Amara</a>
+          </li>
+          <li class="card" id="crew-sister-echo">
+            <div class="portrait" data-initials="SE">
+              <img src="images/sister-echo.jpg" alt="Portrait of Sister Echo" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sister Echo</h4>
+            <p class="card__role">The Listener</p>
+            <p class="card__bio">A bat-eared fox with enormous, sensitive ears and a woven shawl, who listens to the sea itself. Acoustic and sonar scribe, emotional counselor and keeper of quiet truths.</p>
+            <a class="card__talk" href="chat.html?c=sister-echo">Talk to Sister Echo</a>
+          </li>
+          <li class="card" id="crew-brother-haven">
+            <div class="portrait" data-initials="BH">
+              <img src="images/brother-haven.jpg" alt="Portrait of Brother Haven" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Haven</h4>
+            <p class="card__role">The Gentle Hearth</p>
+            <p class="card__bio">A big, sturdy, gentle hoary fox in a green knit shawl, with a ginger tabby cat on his lap. The gentle giant of the order and a warm comfort for anyone who needs a sanctuary.</p>
+            <a class="card__talk" href="chat.html?c=brother-haven">Talk to Brother Haven</a>
+          </li>
+          <li class="card" id="crew-brother-bramble">
+            <div class="portrait" data-initials="BM">
+              <img src="images/brother-bramble.jpg" alt="Portrait of Brother Bramble" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Bramble</h4>
+            <p class="card__role">The Brewmaster Monk</p>
+            <p class="card__bio">A handsome Tibetan fox with a broad, dignified face, thick tawny-gray fur and calm amber eyes, in cream and earthy-brown monk&#x27;s robes with a barley-stalk pendant. Monk, brewmaster and keeper of the hearth.</p>
+            <a class="card__talk" href="chat.html?c=brother-bramble">Talk to Brother Bramble</a>
+          </li>
+          <li class="card" id="crew-brother-zephyr">
+            <div class="portrait" data-initials="BZ">
+              <img src="images/brother-zephyr.jpg" alt="Portrait of Brother Zephyr" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Zephyr</h4>
+            <p class="card__role">The Wandering Monk</p>
+            <p class="card__bio">A handsome corsac fox with a silver-sand coat that ripples like wind over grassland, golden-tipped ears, a linen sash and a satchel. Healer and wandering monk, keeper of the open sky.</p>
+            <a class="card__talk" href="chat.html?c=brother-zephyr">Talk to Brother Zephyr</a>
+          </li>
+          <li class="card" id="crew-sage">
+            <div class="portrait" data-initials="SG">
+              <img src="images/sage.jpg" alt="Portrait of Brother Sage" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Sage</h4>
+            <p class="card__role">The Desert Physician</p>
+            <p class="card__bio">A handsome kit fox with desert-sand fur, a creamy chest and enormous ears, in a linen sash with an herb pouch. Fox healer, herbalist and keeper of the oasis, with a gentle, soothing voice.</p>
+            <a class="card__talk" href="chat.html?c=sage">Talk to Brother Sage</a>
+          </li>
+          <li class="card" id="crew-brother-dash">
+            <div class="portrait" data-initials="BD">
+              <img src="images/brother-dash.jpg" alt="Portrait of Brother Dash" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Brother Dash</h4>
+            <p class="card__role">The Wild Heart</p>
+            <p class="card__bio">A wild swift fox with silvery-gray fur, amber eyes and a feathery tail, who runs on all fours and wears nothing at all. He is the only feral soul aboard the ship presently. Prairie guide, messenger of the wind and spirit of freedom.</p>
+            <a class="card__talk" href="chat.html?c=brother-dash">Talk to Brother Dash</a>
+          </li>
+        </ul>
+      </div>
       <div class="crew-group" aria-labelledby="group-friends">
         <h3 class="group-title" id="group-friends">Friends of the Ship</h3>
+        <p class="group-intro">Guests, guardians and old friends who meet the ship on the wind.</p>
         <ul class="grid">
-          <li class="card">
+          <li class="card" id="crew-cooper">
             <div class="portrait" data-initials="CC">
-              <img src="images/cooper.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/cooper.jpg" alt="Portrait of Captain Cooper" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Captain Cooper</h4>
             <p class="card__role">Ace Pilot</p>
             <p class="card__bio">Known as Daddy Ace, he rules the skies in his plane, the Copper Comet, while Motomo rules the sea.</p>
             <a class="card__talk" href="chat.html?c=cooper">Talk to Cooper</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-ash">
             <div class="portrait" data-initials="AH">
-              <img src="images/ash.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/ash.jpg" alt="Portrait of Ash" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Ash</h4>
             <p class="card__role">Rockabilly silver fox</p>
             <p class="card__bio">Suave and cool, in a leather coat and rolled-cuff jeans.</p>
             <a class="card__talk" href="chat.html?c=ash">Talk to Ash</a>
           </li>
-          <li class="card">
+          <li class="card" id="crew-monty">
             <div class="portrait" data-initials="MY">
-              <img src="images/monty.jpg" alt="" onerror="this.hidden=true">
+              <img src="images/monty.jpg" alt="Portrait of Monty" width="520" height="520" loading="lazy" decoding="async">
             </div>
             <h4 class="card__name">Monty</h4>
             <p class="card__role">The monarch butterfly fox</p>
             <p class="card__bio">A buff red fox with monarch butterfly wings and antennae. Dancer, dreamer, and the prettiest wings on the mountain.</p>
             <a class="card__talk" href="chat.html?c=monty">Talk to Monty</a>
           </li>
-          <li class="card">
-            <div class="portrait" data-initials="BS">
-              <img src="images/brother-silver.jpg" alt="" onerror="this.hidden=true">
+          <li class="card" id="crew-master-tortuga">
+            <div class="portrait" data-initials="MT">
+              <img src="images/master-tortuga.jpg" alt="Portrait of Master Tortuga" width="520" height="520" loading="lazy" decoding="async">
             </div>
-            <h4 class="card__name">Brother Silver</h4>
-            <p class="card__role">Nanny, of the Healing Order of Foxes</p>
-            <p class="card__bio">A silver fox of the Healing Order of Foxes, and Nanny aboard the ship.</p>
-            <a class="card__talk" href="chat.html?c=brother-silver">Talk to Brother Silver</a>
+            <h4 class="card__name">Master Tortuga</h4>
+            <p class="card__role">Sensei and Martial Arts Master</p>
+            <p class="card__bio">An ancient, giant tortoise with a high, scarred shell covered in barnacles and faded runes, a red coat and a yellow neckerchief. A legendary sensei with a coastal old-man drawl and a wicked laugh.</p>
+            <a class="card__talk" href="chat.html?c=master-tortuga">Talk to Tortuga</a>
           </li>
-          <li class="card">
-            <div class="portrait" data-initials="BF">
-              <img src="images/brother-riff.jpg" alt="" onerror="this.hidden=true">
+          <li class="card" id="crew-old-tick">
+            <div class="portrait" data-initials="OK">
+              <img src="images/old-tick.jpg" alt="Portrait of Old Tick" width="520" height="520" loading="lazy" decoding="async">
             </div>
-            <h4 class="card__name">Brother Riff</h4>
-            <p class="card__role">The Jazz Fox</p>
-            <p class="card__bio">The Jazz Fox, of the Healing Order.</p>
-            <a class="card__talk" href="chat.html?c=brother-riff">Talk to Brother Riff</a>
+            <h4 class="card__name">Old Tick</h4>
+            <p class="card__role">Ship&#x27;s Timekeeper</p>
+            <p class="card__bio">A tall, heavy bayou alligator in deep swamp-olive scales with a lazy left eyelid, a gold tooth and a straw hat. A pocket watch lives inside his chest, and you can hear it tick. Sworn buddy of Master Tortuga.</p>
+            <a class="card__talk" href="chat.html?c=old-tick">Talk to Tick</a>
           </li>
-          <li class="card">
-            <div class="portrait" data-initials="SS">
-              <img src="images/sister-solana.jpg" alt="" onerror="this.hidden=true">
+          <li class="card" id="crew-benze">
+            <div class="portrait" data-initials="BG">
+              <img src="images/benze.jpg" alt="Portrait of Benzegator" width="520" height="520" loading="lazy" decoding="async">
             </div>
-            <h4 class="card__name">Sister Solana</h4>
-            <p class="card__role">The Desert Rose</p>
-            <p class="card__bio">The Desert Rose of the Healing Order.</p>
-            <a class="card__talk" href="chat.html?c=sister-solana">Talk to Sister Solana</a>
+            <h4 class="card__name">Benzegator</h4>
+            <p class="card__role">Silver&#x27;s Close Friend and Guest Becoming Crew</p>
+            <p class="card__bio">A big, broad, working-class alligator with deep olive-green scales, sharp lime-green eyes, dark rectangular glasses and a loud Hawaiian shirt, often with a red bandana. A Southern grin and a drink in hand, he is a friend becoming crew.</p>
+            <a class="card__talk" href="chat.html?c=benze">Talk to Benze</a>
+          </li>
+          <li class="card" id="crew-anpu">
+            <div class="portrait" data-initials="AN">
+              <img src="images/anpu.jpg" alt="Portrait of Anpu" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Anpu</h4>
+            <p class="card__role">Keeper of the Threshold</p>
+            <p class="card__bio">A tall black jackal with night-dark fur, luminous violet eyes, a golden-and-blue nemes headdress weathered by sea air, and a khopesh with a pirate&#x27;s mark. The silent watcher of the ship, quiet and measured.</p>
+            <a class="card__talk" href="chat.html?c=anpu">Talk to Anpu</a>
+          </li>
+          <li class="card" id="crew-jak">
+            <div class="portrait" data-initials="JK">
+              <img src="images/jak.jpg" alt="Portrait of Jak" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Jak</h4>
+            <p class="card__role">Guest Packmate and Cameo Champion</p>
+            <p class="card__bio">A lean, weathered grey wolf with ice-blue eyes, a pale heroic mark on his brow, a green cloak, a sword and a shield. A loyal wolf brother who boards when called, holds the line, and leaves the map to Rowan.</p>
+            <a class="card__talk" href="chat.html?c=jak">Talk to Jak</a>
+          </li>
+          <li class="card" id="crew-sarcon-ulfhednar">
+            <div class="portrait" data-initials="SU">
+              <img src="images/sarcon-ulfhednar.jpg" alt="Portrait of Sarcon Ulfhednar" width="520" height="520" loading="lazy" decoding="async">
+            </div>
+            <h4 class="card__name">Sarcon Ulfhednar</h4>
+            <p class="card__role">Shield-Bearer and Planeswalker</p>
+            <p class="card__bio">A powerful white dire wolf from the Frosthowl Clan with a braided mane of metal beads, runic markings, a scar over his left eye and amber-red eyes. Stoic, loyal and honor-bound, a shield-bearer from the plane of Kaldheim.</p>
+            <a class="card__talk" href="chat.html?c=sarcon-ulfhednar">Talk to Sarcon</a>
           </li>
         </ul>
       </div>
+      <!-- CREW:END -->
       </div>
     </section>
 
