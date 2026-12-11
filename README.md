@@ -23,6 +23,7 @@ For GitHub Pages, publish the repository from the root of this folder (the folde
 - `fonts/` — bundled Cinzel and Cormorant Garamond (SIL Open Font License). The live page does not call any font or script CDN. The only outside call is the chat relay, and only after `CHAT_ENDPOINT` is set.
 - `images/` — a round-cropped portrait for each crew member who has a picture, named after the crew member (for example `sister-echo.jpg`). Anyone without a picture shows a gold-ringed monogram instead.
 - `chat.html`, `chat.js`, `config.js`, `personas.js` — the Meet the Crew chat (see below)
+- `captain.html`, `captain.js` — The Captain page, a gallery of Motomo's forms with a lightbox (images in `images/captain/`; add a form by adding one entry to the list in `captain.js`)
 - `forms.html`, `forms.js` — The Captain's Many Forms, a gallery of Motomo's looks
 - `worker/` — the optional chat relay (Cloudflare Worker)
 

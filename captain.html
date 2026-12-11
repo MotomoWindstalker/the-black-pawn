@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <title>The Captain — The Black Pawn</title>
+  <meta name="description" content="Meet Captain Motomo Windstalker of The Black Pawn, a white Arctic wolf with many forms and one soul. A gallery of his looks, from the monk to the Crimson Wolf King.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="captain-page">
+  <a class="skip" href="#main">Skip to the gallery</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="emblem" src="emblem.svg" alt="">
+      <span class="brand__name">The Black Pawn</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html#about">The Ship</a>
+      <a href="index.html#crew">The Crew</a>
+      <a href="captain.html" aria-current="page">Captain</a>
+      <a href="forms.html">The Forms</a>
+      <a href="chat.html">Meet the Crew</a>
+      <a href="index.html#watch">Watch</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="crew" aria-label="The Captain">
+      <div class="section-inner">
+        <h1 class="section-title">The Captain</h1>
+        <svg class="flourish" viewBox="0 0 240 16" aria-hidden="true" focusable="false">
+          <path fill="none" stroke="currentColor" stroke-width="1.2" d="M4 8 H96"/>
+          <path fill="none" stroke="currentColor" stroke-width="1.2" d="M144 8 H236"/>
+          <path fill="currentColor" d="M120 2.5 L126 8 L120 13.5 L114 8 Z"/>
+          <circle cx="104" cy="8" r="1.6" fill="currentColor"/>
+          <circle cx="136" cy="8" r="1.6" fill="currentColor"/>
+        </svg>
+        <p class="lede captain-intro">Ahoy, and welcome aboard. I am Motomo Windstalker, Captain of The Black Pawn, a white wolf who has worn many coats, many looks, and many wings along the way. Every one of these is me, and each is still the same soul. Take a look around, tap any portrait to see it up close, and know that more forms will keep joining the gallery as the voyage goes on.</p>
+        <ul class="captain-gallery" id="captain-gallery"></ul>
+        <noscript><p class="captain-intro">The gallery needs a little script to sail. Please turn it on to meet every form of the Captain.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-name" hidden>
+    <button type="button" class="lightbox__btn lightbox__close" id="lightbox-close" aria-label="Close the viewer">&times;</button>
+    <button type="button" class="lightbox__btn lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Previous form">&#8249;</button>
+    <button type="button" class="lightbox__btn lightbox__nav lightbox__next" id="lightbox-next" aria-label="Next form">&#8250;</button>
+    <figure class="lightbox__fig">
+      <div class="lightbox__stage"><img id="lightbox-img" alt=""></div>
+      <figcaption class="lightbox__cap">
+        <strong id="lightbox-name"></strong>
+        <span id="lightbox-caption"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer__flag" aria-hidden="true"><img class="emblem" src="emblem.svg" alt=""></div>
+    <p>Stories by Motomo Windstalker · Animated with Grok Imagine</p>
+  </footer>
+
+  <script src="captain.js"></script>
+</body>
+</html>
